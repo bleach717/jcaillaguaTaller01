@@ -84,6 +84,31 @@ public partial class vRegistro : ContentPage
                              $"Campus: {pkCampus.SelectedItem}";
 
         await DisplayAlert("Datos registrados", salida,"Aceptar");
+        string fileName = $"Registro_{DateTime.Now:yyyyMMdd_HHmmss}.txt";
+        string filePath = Path.Combine(FileSystem.AppDataDirectory, fileName);
+        try
+        {
+            File.WriteAllText(filePath, salida);
+            await DisplayAlert("Éxito", $"Formulario enviado correctamente.\nArchivo guardado:\n{filePath}", "Aceptar");
+        }
+        catch (Exception ex)
+        {
+            await DisplayAlert("Error", $"No se pudo guardar el archivo.\n{ex.Message}", "Aceptar");
+            return;
+        }
+
+        // Limpiar formulario 
+        pkIdentificacion.SelectedIndex = -1;
+        txtNumero.Text = string.Empty;
+        txtPaterno.Text = string.Empty;
+        txtMaterno.Text = string.Empty;
+        txtNombres.Text = string.Empty;
+        txtTelefono.Text = string.Empty;
+        txtCorreo.Text = string.Empty;
+        txtConfirmacin.Text = string.Empty;
+        pkCarrera.SelectedIndex = -1;
+        pkModalidad.SelectedIndex = -1;
+        pkCampus.SelectedIndex = -1;
     }
 
 
