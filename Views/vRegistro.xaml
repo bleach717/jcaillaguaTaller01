@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="jcaillaguaTaller01.Views.vRegistro"
+             Title="vRegistro"
+             BackgroundColor="White">
+    <ScrollView>
+        <VerticalStackLayout>
+            <Label 
+                Padding="50"
+                Text="FASE A - GRADO"
+                FontSize="30"
+                FontFamily="Arial"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" 
+                TextColor="Black"/>
+            <Label 
+                Text="Formulario de registro"
+                FontSize="15"
+                FontFamily="Arial"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" 
+                TextColor="Black"/>
+            <Label 
+                Text="Complete la siguiente información para realizar su inscripción."
+                FontSize="15"
+                FontFamily="Arial"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" 
+                TextColor="Black"/>
+        
+            <Frame BorderColor="Gray"
+               CornerRadius="5"
+               Padding="10"
+               BackgroundColor="White"
+               Margin="20,10">
+                <Grid RowSpacing="10">
+                    <!--fILAS-->
+                    <Grid.RowDefinitions>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+                    <!--ColumnaS-->
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+
+                    <Label Text="Identificación:"
+                           FontSize="16"
+                           Grid.Row="0"
+                           Grid.Column="0"
+                           TextColor="black"/>
+                    <Label Text="Apellidos:"
+                           FontSize="16"
+                           Grid.Row="1"
+                           Grid.Column="0"
+                           TextColor="Black"/>
+                    <Label Text="Nombres completos:"
+                           FontSize="16"
+                           Grid.Row="2"
+                           Grid.Column="0"
+                           TextColor="black"/>
+                    <Label Text="Teléfono personal:"
+                           FontSize="16"
+                           Grid.Row="3"
+                           Grid.Column="0"
+                           TextColor="Black"/>
+                    <Label Text="Correo personal:"
+                           FontSize="16"
+                           Grid.Row="4"
+                           Grid.Column="0"
+                           TextColor="black"/>
+                    <Label Text="Confirmar correo:"
+                           FontSize="16"
+                           Grid.Row="5"
+                           Grid.Column="0"
+                           TextColor="black"/>
+
+
+                    <Picker x:Name="pkIdentificacion"
+                            Grid.Row="0"
+                            Grid.Column="1"
+                            BackgroundColor="Grey">
+                        <Picker.Items>
+                            <x:String>Cedula</x:String>
+                            <x:String>Pasaporte</x:String>
+                        </Picker.Items>
+                    </Picker>
+                    <Entry x:Name="txtNumero"
+                           Placeholder="Numero"
+                           Grid.Row="0"
+                           Grid.Column="2"
+                           Keyboard="Numeric"
+                           MaxLength="10"
+                           TextColor="black"/>
+
+                    <Entry x:Name="txtPaterno"
+                           Placeholder="Paterno"
+                           Grid.Row="1"
+                           Grid.Column="1"
+                           TextColor="black"/>
+                    <Entry x:Name="txtMaterno"
+                           Placeholder="Materno"
+                           Grid.Row="1"
+                           Grid.Column="2"
+                           TextColor="black"/>
+
+                    <Entry x:Name="txtNombres"
+                            Placeholder="Nombres"
+                            Grid.Row="2"
+                            Grid.Column="1"
+                            TextColor="black"/>
+
+                    <Entry x:Name="txtTelefono"
+                           Placeholder="Telefono"
+                           Grid.Row="3"
+                           Grid.Column="1"
+                           TextColor="black"
+                           MaxLength="10"
+                           Keyboard="Telephone"/>
+
+                    <Entry x:Name="txtCorreo"
+                           Placeholder="----"
+                           Grid.Row="4"
+                           Grid.Column="1"
+                           TextColor="black"
+                           Keyboard="Email"/>
+
+                    <Entry x:Name="txtConfirmacin"
+                           Placeholder="----"
+                           Grid.Row="5"
+                           Grid.Column="1"
+                           TextColor="black"
+                           Keyboard="Email"/>
+                </Grid>
+            </Frame>
+            <Grid RowSpacing="10" Margin="20,10">
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+
+                <Label Text="Carrera:"
+                FontSize="16"
+                Grid.Row="0"
+                Grid.Column="0"
+                TextColor="Black"/>
+
+                <Label Text="Modalidad:"
+                FontSize="16"
+                Grid.Row="1"
+                Grid.Column="0"
+                TextColor="Black"/>
+
+                <Label Text="Campus:"
+                FontSize="16"
+                Grid.Row="2"
+                Grid.Column="0"
+                TextColor="Black"/>
+
+                <Picker x:Name="pkCarrera"
+                            Grid.Row="0"
+                            Grid.Column="1"
+                            BackgroundColor="Grey">
+                    <Picker.Items>
+                        <x:String>ADMINISTRACIÓN DE EMPRESAS</x:String>
+                        <x:String>CIENCIAS DE LA EDUCACIÓN BÁSICA</x:String>
+                        <x:String>CIENCIAS DE LA EDUCACIÓN INICIAL</x:String>
+                        <x:String>CONTABILIDAD Y AUDITORÍA</x:String>
+                        <x:String>DISEÑO DIGITAL</x:String>
+                        <x:String>ELECTRÓNICA Y AUTOMATIZACIÓN</x:String>
+                        <x:String>INFORMÁTICA</x:String>
+                        <x:String>MEDICINA</x:String>
+                        <x:String>PSICOLOGÍA</x:String>
+                        <x:String>SISTEMAS DE INFORMACIÓN</x:String>
+                        <x:String>TELECOMUNICACIONES</x:String>
+                    </Picker.Items>
+                </Picker>
+
+                <Picker x:Name="pkModalidad"
+                            Grid.Row="1"
+                            Grid.Column="1"
+                            BackgroundColor="Grey">
+                    <Picker.Items>
+                        <x:String>PRESENCIAL</x:String>
+                        <x:String>SEMIPRESENCIAL</x:String>
+                        <x:String>EN LINEA</x:String>
+                    </Picker.Items>
+                </Picker>
+
+                <Picker x:Name="pkCampus"
+                            Grid.Row="2"
+                            Grid.Column="1"
+                            BackgroundColor="Grey">
+                    <Picker.Items>
+                        <x:String>Campus Matriz - Francisco Pizarro E4-142 y Marieta de Veintimilla</x:String>
+                    </Picker.Items>
+                </Picker>
+
+            </Grid>
+
+            <Button x:Name="btnEnviarInscripcion"
+                    Text="Enviar Inscripcion"
+                     WidthRequest="200"
+                     HeightRequest="50"
+                     BackgroundColor="Gray"
+                     TextColor="White"
+                    Clicked="btnEnviarInscripcion_Clicked">
+            </Button>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
